@@ -1,0 +1,27 @@
+# Environment configuration (contains secrets)
+.env
+
+# Log files
+logs/
+*.log
+
+# State files
+state/
+*.state
+
+# Job metadata
+job_metadata.json
+
+# Temporary files
+*.tmp
+*.temp
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

@@ -1,0 +1,15 @@
+{
+  "application_details": {
+    "application": "local:///opt/ibm/spark/examples/src/main/python/pi.py",
+    "arguments": ["10"],
+    "spark_version": "3.5",
+    "conf": {
+      "spark.app.name": "test-minimal-pi",
+      "spark.driver.cores": "1",
+      "spark.driver.memory": "1G",
+      "spark.executor.cores": "1",
+      "spark.executor.memory": "1G",
+      "ae.spark.executor.count": "1"
+    }
+  }
+}

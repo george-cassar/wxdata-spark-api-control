@@ -1,0 +1,22 @@
+{
+  "application_details": {
+    "application": "/mnts/scripts/example-spark-job.py",
+    "spark_version": "3.5",
+    "conf": {
+      "spark.app.name": "example-spark-job",
+      "spark.driver.cores": "1",
+      "spark.driver.memory": "4G",
+      "spark.executor.cores": "1",
+      "spark.executor.memory": "4G",
+      "ae.spark.executor.count": "1",
+      "spark.hadoop.wxd.apikey": "ZenApiKey <your-base64-encoded-credentials>",
+      "spark.sql.catalog.iceberg_data.client-pool-cache-enabled": "false"
+    }
+  },
+  "volumes": [
+    {
+      "name": "cpd::your-volume-name",
+      "mount_path": "/mnts/scripts"
+    }
+  ]
+}
