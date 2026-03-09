@@ -41,32 +41,32 @@ This system provides a complete solution for Spark job lifecycle management on w
 - ✅ **Security** - Token-based authentication, no credentials in code
 
 ### Advanced Features
-- 🔄 Automatic job state polling with configurable intervals
-- ⏱️ Timeout protection with configurable limits
-- 📊 JSON and text output formats
-- 🔍 Verbose mode for detailed debugging
-- 📝 Job metadata persistence
-- 🧹 Automatic log cleanup based on retention policy
+- Automatic job state polling with configurable intervals
+- Timeout protection with configurable limits
+- JSON and text output formats
+- Verbose mode for detailed debugging
+- Job metadata persistence
+- Automatic log cleanup based on retention policy
 
 ## Architecture
 
 ```
 wxdata-spark-api-control/
-├── bin/                          # Executable scripts
+├── bin/                         # Executable scripts
 │   ├── wxd-run-job.sh           # Main orchestration script (use this for Control-M)
 │   ├── wxd-submit-job.sh        # Job submission only
 │   ├── wxd-check-job.sh         # Job status checker
 │   └── wxd-cancel-job.sh        # Job cancellation
-├── lib/                          # Shared libraries
+├── lib/                         # Shared libraries
 │   ├── logging.sh               # Logging utilities
 │   └── common.sh                # Common functions and error handling
-├── payloads/                     # Job payload JSON files
+├── payloads/                    # Job payload JSON files
 │   └── *.json                   # Spark job configurations
-├── logs/                         # Log files (auto-created)
-├── state/                        # Job state files (auto-created)
-├── .env                          # Environment configuration (create from template)
-├── .env.template                 # Environment configuration template
-└── README.md                     # This file
+├── logs/                        # Log files (auto-created)
+├── state/                       # Job state files (auto-created)
+├── .env                         # Environment configuration (create from template)
+├── .env.template                # Environment configuration template
+└── README.md                    # This file
 ```
 
 ## Prerequisites
